@@ -1,4 +1,5 @@
 // frontend/src/App.jsx
+// UI and Analytics Layout
 import React, { useState, useEffect } from 'react';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
 // 🆕 IMPORT EXCEL UTILITY ENGINE
