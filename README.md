@@ -1,126 +1,253 @@
-# 🏭 Industrial BDA Lifecycle Tracker & CRM Platform
+# 🏭 Manufacturing CRM Platform
 
-A premium full-stack MERN (MongoDB, Express.js, React, Node.js) application engineered for modern manufacturing corporations to automate, track, and audit their Business Development Associate (BDA) sales pipelines. Features an interactive visual analytics engine and automated financial auditing capabilities.
+<p align="center">
+  <img src="https://img.shields.io/badge/MERN-Stack-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database-MongoDB-darkgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deployment-Render-purple?style=for-the-badge" />
+</p>
+
+<p align="center">
+  A modern full-stack CRM platform built for manufacturing companies to manage leads, track BD pipelines, visualize analytics, and automate operational workflows.
+</p>
 
 ---
 
-## 📂 System Folder Directory Structure
+## 🚀 Live Demo
 
-Below is the strict hierarchical structural architecture of the core codebase engine:
+🔗 **Live Website:**
+https://manufacturing-crm-1.onrender.com/
+
+---
+
+## 📸 Project Preview
+
+<img width="1917" height="885" alt="image" src="https://github.com/user-attachments/assets/51fc24fc-cd58-45bc-95b5-7ba100be6503" />
+
+---
+
+# ✨ Features
+
+## 📊 Real-Time Analytics Dashboard
+
+* Live revenue tracking
+* Pipeline stage visualization
+* Dynamic analytics updates
+* Interactive donut charts using Recharts
+
+## 🔍 Smart Search & Filtering
+
+* Instant lead searching
+* Lifecycle stage filters
+* Fast client lookup system
+
+## 📁 Excel Export System
+
+* One-click XLSX export
+* Financial audit support
+* Downloadable lead reports
+
+## ⚡ Dynamic UI Experience
+
+* Real-time UI synchronization
+* Responsive dashboard design
+* Modern Tailwind CSS interface
+
+## 🔐 Backend Architecture
+
+* RESTful API architecture
+* MongoDB schema validation
+* Structured Express routing
+* Mongoose data modeling
+
+---
+
+# 🛠️ Tech Stack
+
+| Category   | Technologies                        |
+| ---------- | ----------------------------------- |
+| Frontend   | React, Tailwind CSS, Recharts, Vite |
+| Backend    | Node.js, Express.js                 |
+| Database   | MongoDB, Mongoose                   |
+| Deployment | Render                              |
+| Utilities  | XLSX, Nodemon                       |
+
+---
+
+# 🏗️ System Architecture
 
 ```text
 manufacturing-crm/
+│
 ├── backend/
 │   ├── config/
-│   │   └── db.js                 # Core database network configuration
 │   ├── controllers/
-│   │   └── pipelineController.js # Direct CRUD logic operations routers
 │   ├── models/
-│   │   └── Prospect.js           # Mongoose strict database structural schemas
 │   ├── routes/
-│   │   └── pipelineRoutes.js     # Express endpoint URL distribution maps
-│   ├── .env                      # Cloud runtime credentials and private keys
-│   ├── package.json              # Server dependencies and configuration scripts
-│   └── server.js                 # Master bootup node runtime server engine
-└── frontend/
-    ├── public/                   # Asset distribution store nodes
-    ├── src/
-    │   ├── App.jsx               # UI view layer, dynamic charts & filtration algorithms
-    │   ├── index.css             # Tailwind standard compilation core styling
-    │   └── main.jsx              # Master DOM injection compiler script
-    ├── .env                      # Global client runtime network endpoint keys
-    ├── package.json              # UI dependencies (recharts, xlsx, tailwindcss)
-    └── vite.config.js            # Vite asset compiler and bundler configurations
+│   └── server.js
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   └── vite.config.js
+│
+└── README.md
+```
 
-🚀 Key Architectural Features
-Intake Engineering: Standardized multi-field client onboarding forms with strict schema-level validations and Mongoose-level constraints.
+---
 
-Live Operational Ledger: Real-time synchronized dashboard layout with no-refresh view mutations and automatic revenue calculation updates.
+# ⚙️ Installation & Setup
 
-Global Query Matrix: Instant character-matching search engine coupled with lifecycle stage category filters.
+## 1️⃣ Clone Repository
 
-Conversion Analytics: Dynamic circular donut chart mapping pipeline density distribution (powered by Recharts).
+```bash
+git clone <your-repository-url>
+cd manufacturing-crm
+```
 
-One-Click Financial Audit: Automated client registry spreadsheet extraction engine using native binary xlsx structures.
+---
 
-🛠️ System Pre-requisites
-Ensure you have the following environmental runtime configurations established locally:
+## 2️⃣ Backend Setup
 
-Node.js (v18.x or higher)
+```bash
+cd backend
+npm install
+npm run dev
+```
 
-npm (v9.x or higher)
+Backend will start at:
 
-MongoDB Community Server (Running locally on port 27017 or an active cloud database cluster URI)
+```bash
+http://localhost:5000
+```
 
-🔋 Environment Variables Configuration
-The system isolates all credentials and dynamic ports using environments variables. Before boot-up, establish .env file configurations within the respective folder sub-layers.
+---
 
-1. Backend Server Configuration
-Create a file named .env inside your backend/ folder and append:
+## 3️⃣ Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend will start at:
+
+```bash
+http://localhost:5173
+```
+
+---
+
+# 🔑 Environment Variables
+
+## Backend `.env`
+
+```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/manufacturing-crm
+```
 
-2. Frontend Application Configuration
-Create a file named .env inside your frontend/ folder and append:
+## Frontend `.env`
+
+```env
 VITE_BACKEND_URL=http://localhost:5000/api/leads
+```
 
-🏁 Local Installation & Run Procedures
-Follow this strict step-by-step sequence to spin up the local development instance.
+---
 
-Step 1: Initialize the Application Core
-Clone the repository and jump straight into the root hub folder:
-cd manufacturing-crm
+# 📈 Core Functionalities
 
-Step 2: Configure and Run Backend Infrastructure
-Open a fresh terminal layout pipeline and execute:
+* ✅ Lead Intake System
+* ✅ CRUD Operations
+* ✅ Revenue Analytics
+* ✅ Pipeline Tracking
+* ✅ Lifecycle Management
+* ✅ Search & Filtering
+* ✅ Excel Exporting
+* ✅ Interactive Charts
+* ✅ Responsive Dashboard
 
-Move to the backend folder
-cd backend
+---
 
-Inject essential full-stack structural dependencies
-npm install
+# 📊 API Endpoints
 
-Initialize development runtime cluster via nodemon engine
-npm run dev
+| Method | Endpoint         | Description     |
+| ------ | ---------------- | --------------- |
+| GET    | `/api/leads`     | Fetch all leads |
+| POST   | `/api/leads`     | Create new lead |
+| PUT    | `/api/leads/:id` | Update lead     |
+| DELETE | `/api/leads/:id` | Delete lead     |
 
-The database and REST API routing pipelines should now be fully live locally via http://localhost:5000.
+---
 
-Step 3: Configure and Run Frontend View Layer
-Open a secondary parallel terminal split environment and execute:
+# 🌟 Future Improvements
 
-Move to the frontend folder
-cd frontend
+* 🔐 JWT Authentication
+* 👥 Role-Based Access Control
+* 📧 Email Notifications
+* 📅 Calendar Integration
+* 📱 Mobile Optimization
+* 🤖 AI-Powered Insights
+* 📊 Advanced Reporting System
 
-Inject development UI, chart components, and excel binary dependencies
-npm install
+---
 
-Initialize the Vite runtime compiler assets server
-npm run dev
+# 🚀 Deployment
 
-The user interface dashboard matrix will instantly spin up inside your browser at http://localhost:5173.
+## Frontend + Backend Hosted On Render
 
-🔬 System Evaluation Testing Protocol
-Follow these evaluation procedures to verify full system convergence:
+Live Deployment:
+https://manufacturing-crm-1.onrender.com/
 
-Open http://localhost:5173 inside your viewport.
+---
 
-Utilize the Intake Form to commit a live test node structure into the database cloud grid. Verify that the form clears out and the table syncs instantly.
+# 🧪 Testing Workflow
 
-Test the Global Search Matrix by filtering target corporate entity keywords or specific client names.
+1. Create a new lead
+2. Search/filter records
+3. Update lifecycle stages
+4. Watch analytics update live
+5. Export records as Excel sheet
 
-Mutate lifecycle dropdown configurations (e.g., change stage from New to Won) to witness the Donut Pie Chart and aggregate revenue counters perform mathematical updates live.
+---
 
-Hit the green Export Ledger button to verify instant binary spreadsheet layout generation and download triggers.
+# 📚 Learning Outcomes
 
-🌳 Applied Git Lifecycle Best Practices (Commit History)
-To maintain a clean and industry-standard documentation tracking ledger, developers must push incremental changes using structured semantic messages:
+Through this project, I gained practical experience in:
 
-chore: initial project directory structuring for frontend and backend
+* Full-stack MERN development
+* REST API architecture
+* MongoDB schema design
+* Dashboard UI development
+* State management
+* Data visualization
+* Deployment workflows
+* Excel file generation
 
-feat: implement baseline lead intake engine with full CRUD and database schemas
+---
 
-feat: integrate dynamic search matrix filters and visual analytics pie chart
+# 👨‍💻 Author
 
-feat: inject one-click binary excel spreadsheet export utility for ledger audits
+### Atharva
 
-docs: clear Mongoose warnings and add comprehensive README documentation setup guidelines.
+* 💼 MERN Stack Developer
+* 🚀 Passionate about Full-Stack Development
+* 📚 Exploring scalable web architectures
+
+---
+
+# ⭐ Support
+
+If you liked this project:
+
+* 🌟 Star the repository
+* 🍴 Fork the project
+* 🛠️ Contribute improvements
+
+---
+
+<p align="center">
+  Built with ❤️ using the MERN Stack
+</p>
